@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="daily_step_goal">8000</integer>
+    <integer name="sleep_goal_hours">8</integer>
+    <integer name="chart_animation_millis">700</integer>
+</resources>

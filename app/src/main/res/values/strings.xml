@@ -1,0 +1,94 @@
+<resources>
+    <string name="app_name">HealthPulse</string>
+
+    <string name="dashboard_title">This week</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_try_again">Try again</string>
+    <string name="action_back">Back</string>
+
+    <!-- health connect status -->
+    <string name="hc_unsupported_title">Health Connect not supported</string>
+    <string name="hc_unsupported_message">This device can\'t run Health Connect, so HealthPulse has no data to show.</string>
+    <string name="hc_update_title">Health Connect needed</string>
+    <string name="hc_update_message">Install or update Health Connect from the Play Store, then come back here.</string>
+    <string name="hc_update_action">Get Health Connect</string>
+
+    <string name="permissions_title">Allow access to your health data</string>
+    <string name="permissions_message">HealthPulse reads your steps, sleep, active calories and workouts from Health Connect, and saves the workouts you log. Nothing leaves your device.</string>
+    <string name="permissions_action">Grant access</string>
+    <string name="permissions_open_settings">Open Health Connect</string>
+
+    <string name="error_title">Couldn\'t load your data</string>
+    <string name="error_permission_denied">HealthPulse doesn\'t have permission for this data.</string>
+    <string name="error_service_unavailable">Health Connect isn\'t responding right now.</string>
+    <string name="error_invalid_input">Some of the values aren\'t valid.</string>
+    <string name="error_unknown">Something went wrong.</string>
+
+    <string name="empty_title">Nothing recorded yet</string>
+    <string name="empty_message">No steps, sleep or calories in the last 7 days. Log a workout or sync a fitness app with Health Connect. Pull down to refresh.</string>
+
+    <!-- summary -->
+    <string name="summary_steps">Steps</string>
+    <string name="summary_steps_avg">%1$s a day on average</string>
+    <string name="summary_sleep">Sleep</string>
+    <string name="summary_sleep_caption">average per night</string>
+    <string name="summary_calories">Active kcal</string>
+    <string name="summary_calories_caption">burned in 7 days</string>
+    <string name="summary_workouts">Workouts</string>
+    <plurals name="summary_workouts_caption">
+        <item quantity="one">session this week</item>
+        <item quantity="other">sessions this week</item>
+    </plurals>
+
+    <!-- charts -->
+    <string name="chart_steps_title">Daily steps</string>
+    <string name="chart_steps_subtitle">Dashed line is your %1$s step goal</string>
+    <string name="chart_calories_title">Active calories</string>
+    <string name="chart_calories_subtitle">kcal burned each day</string>
+    <string name="chart_sleep_title">Sleep</string>
+    <string name="chart_sleep_subtitle">Hours per night, goal %1$d h</string>
+    <string name="chart_entry">%1$s %2$s</string>
+    <string name="steps_value">%1$s steps</string>
+    <string name="calories_value">%1$s kcal</string>
+    <string name="sleep_duration">%1$dh %2$dm</string>
+
+    <string name="workouts_title">Workouts this week</string>
+    <string name="workouts_empty">No workouts yet. Tap Log workout to add one.</string>
+    <string name="workout_minutes">%1$d min</string>
+
+    <!-- log workout -->
+    <string name="log_workout_title">Log workout</string>
+    <string name="log_workout_type">Workout type</string>
+    <string name="log_workout_duration">Duration</string>
+    <string name="log_workout_duration_error">Enter between 1 and %1$d minutes</string>
+    <string name="log_workout_calories">Calories burned</string>
+    <string name="log_workout_calories_hint">Optional</string>
+    <string name="log_workout_calories_error">Enter up to %1$d kcal</string>
+    <string name="log_workout_save">Save to Health Connect</string>
+    <string name="log_workout_success">Workout saved</string>
+    <string name="log_workout_failed">Couldn\'t save workout. %1$s</string>
+    <string name="unit_minutes">min</string>
+    <string name="unit_kcal">kcal</string>
+
+    <string name="workout_running">Running</string>
+    <string name="workout_walking">Walking</string>
+    <string name="workout_cycling">Cycling</string>
+    <string name="workout_swimming">Swimming</string>
+    <string name="workout_strength">Strength training</string>
+    <string name="workout_hiit">HIIT</string>
+    <string name="workout_yoga">Yoga</string>
+    <string name="workout_hiking">Hiking</string>
+    <string name="workout_other">Other</string>
+
+    <!-- privacy policy -->
+    <string name="privacy_policy_title">Privacy policy</string>
+    <string name="privacy_intro">HealthPulse is a personal dashboard for the health data you already keep in Health Connect.</string>
+    <string name="privacy_data_title">What we read and write</string>
+    <string name="privacy_data_body">With your permission the app reads steps, sleep sessions, active calories burned and exercise sessions. It writes exercise sessions and active calories only when you log a workout yourself.</string>
+    <string name="privacy_usage_title">How it\'s used</string>
+    <string name="privacy_usage_body">Data is only used to draw your weekly charts and summaries on this device. It is never sold, shared or used for ads.</string>
+    <string name="privacy_storage_title">Storage</string>
+    <string name="privacy_storage_body">HealthPulse doesn\'t keep its own copy of your health data and has no server. Everything stays in Health Connect.</string>
+    <string name="privacy_control_title">Your control</string>
+    <string name="privacy_control_body">You can change or revoke access any time in Health Connect settings. Revoking access stops the app from reading or writing any data.</string>
+</resources>
